@@ -1,0 +1,35 @@
+.attendance-toolbar{
+
+display:flex;
+
+gap:15px;
+
+margin-bottom:25px;
+
+flex-wrap:wrap;
+
+}
+
+.attendance-toolbar input{
+
+padding:10px;
+
+border-radius:8px;
+
+border:1px solid #ddd;
+
+min-width:220px;
+
+}
+
+.attendance-toolbar select{
+
+padding:10px;
+
+border-radius:8px;
+
+border:1px solid #ddd;
+
+min-width:180px;
+
+}

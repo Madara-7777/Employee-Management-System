@@ -1,0 +1,79 @@
+.leave-toolbar{
+
+display:flex;
+
+gap: 20px;
+
+margin-bottom:20px;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+}
+
+.leave-toolbar input{
+
+padding:10px 14px;
+
+border:1px solid #d1d5db;
+
+border-radius:8px;
+
+min-width:240px;
+
+font-size:14px;
+
+outline:none;
+
+}
+
+.leave-toolbar input:focus{
+
+border-color:#2563eb;
+
+}
+
+.leave-toolbar select{
+
+padding:10px 14px;
+
+border:1px solid #d1d5db;
+
+border-radius:8px;
+
+font-size:14px;
+
+outline:none;
+
+}
+
+.leave-toolbar select:focus{
+
+border-color:#2563eb;
+
+}
+
+@media(max-width:768px){
+
+.leave-toolbar{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.leave-toolbar input{
+
+width:100%;
+
+}
+
+.leave-toolbar select{
+
+width:100%;
+
+}
+
+}

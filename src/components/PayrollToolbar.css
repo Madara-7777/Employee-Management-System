@@ -1,0 +1,55 @@
+.payroll-toolbar{
+
+display:flex;
+
+gap:15px;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+margin-bottom:20px;
+
+}
+
+.payroll-toolbar input{
+
+flex:1;
+
+min-width:250px;
+
+padding:10px 15px;
+
+border:1px solid #d1d5db;
+
+border-radius:8px;
+
+font-size:14px;
+
+outline:none;
+
+}
+
+.payroll-toolbar input:focus{
+
+border-color:#2563eb;
+
+}
+
+@media(max-width:768px){
+
+.payroll-toolbar{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.payroll-toolbar input{
+
+width:100%;
+
+}
+
+}

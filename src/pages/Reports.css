@@ -1,0 +1,15 @@
+.reports-page{
+
+padding:20px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+background:#f8fafc;
+
+min-height:100vh;
+
+}

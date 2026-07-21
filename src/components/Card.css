@@ -1,0 +1,49 @@
+.card{
+
+background:#ffffff;
+
+border-radius:12px;
+
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+overflow:hidden;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+.card-header{
+
+padding:18px 20px;
+
+border-bottom:1px solid #e5e7eb;
+
+background:#f8fafc;
+
+}
+
+.card-header h3{
+
+margin:0;
+
+font-size:18px;
+
+font-weight:600;
+
+color:#1f2937;
+
+}
+
+.card-body{
+
+padding:20px;
+
+}

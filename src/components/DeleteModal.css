@@ -1,0 +1,135 @@
+/* Overlay */
+.delete-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(15,23,42,.55);
+    backdrop-filter:blur(6px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+    animation:fadeIn .25s ease;
+}
+
+/* Modal */
+.delete-modal{
+    width:420px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:28px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+    animation:popIn .25s ease;
+}
+
+/* Delete Icon */
+.delete-icon{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    background:#FEE2E2;
+    color:#DC2626;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+}
+
+/* Title */
+.delete-modal h2{
+    margin-top:18px;
+    margin-bottom:8px;
+    color:#111827;
+}
+
+/* Description */
+.delete-text{
+    color:#6B7280;
+    margin-bottom:20px;
+}
+
+/* Employee Info */
+.employee-preview{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    background:#F9FAFB;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:18px;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#DBEAFE;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+}
+
+/* Warning */
+.delete-warning{
+    background:#FEF2F2;
+    color:#B91C1C;
+    padding:12px;
+    border-radius:10px;
+    font-size:14px;
+    margin-bottom:22px;
+}
+
+/* Buttons */
+.delete-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+}
+
+.cancel-btn,
+.delete-btn{
+    border:none;
+    padding:11px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.2s;
+}
+
+.cancel-btn{
+    background:#E5E7EB;
+    color:#374151;
+}
+
+.cancel-btn:hover{
+    background:#D1D5DB;
+}
+
+.delete-btn{
+    background:#DC2626;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:#B91C1C;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes popIn{
+    from{
+        transform:scale(.9);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
